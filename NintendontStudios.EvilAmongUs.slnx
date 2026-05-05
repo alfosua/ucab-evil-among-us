@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/">
+    <Project Path="src/Core/EvilAmongUs.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/DesktopGL/">
+    <Project Path="src/DesktopGL/EvilAmongUs.DesktopGL.csproj" />
+  </Folder>
+</Solution>
